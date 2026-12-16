@@ -1,0 +1,29 @@
+{
+  "name": "url-shortener-project",
+  "version": "1.0.0",
+  "description": "The project is when Someone visits the short link → the server looks up the original URL and redirects them",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaazQureshi-Code/URL-Shortener-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MaazQureshi-Code/URL-Shortener-project/issues"
+  },
+  "homepage": "https://github.com/MaazQureshi-Code/URL-Shortener-project#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14",
+    "pg": "^8.23.1"
+  }
+}
